@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --rs-primary: #172554;
+    --rs-indigo: #4f46e5;
+    --rs-secondary: #10b981;
+    --rs-bg: #f8fafc;
+    --rs-surface: #ffffff;
+    --rs-heading: #0f172a;
+    --rs-body: #64748b;
+    --rs-border: #e2e8f0;
+  }
+
+  .dark {
+    --rs-bg: #0b1120;
+    --rs-surface: #111827;
+    --rs-heading: #f8fafc;
+    --rs-body: #94a3b8;
+    --rs-border: #1e293b;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: var(--rs-bg);
+    color: var(--rs-heading);
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  }
+
+  .dark input,
+  .dark select,
+  .dark textarea {
+    color-scheme: dark;
+    background-color: #1e293b;
+    color: #f8fafc;
+    border-color: #334155;
+  }
+
+  .dark input::placeholder,
+  .dark textarea::placeholder {
+    color: #94a3b8;
+  }
+}
